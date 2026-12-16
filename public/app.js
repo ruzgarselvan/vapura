@@ -147,13 +147,106 @@
   // ------------------------------------------------------------ güzergâh
   const byName = (a, b) => STOPS[a].name.localeCompare(STOPS[b].name, 'tr');
 
+  // ------------------------------------------------------------ iskele kutusu (yaz ya da seç)
+  const FOLD = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u' };
+  const fold = (t) => t.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g, (ch) => FOLD[ch]);
+  const SIDE = { avrupa: 'Avrupa', anadolu: 'Anadolu', adalar: 'Adalar' };
+
+  function combo(input, getOptions, onPick) {
+    const list = document.getElementById(input.getAttribute('aria-controls'));
+    let items = [];
+    let active = -1;
+    const nameOf = (id) => STOPS[id].name;
+
+    function matches(q) {
+      const all = getOptions();
+      const f = fold(q.trim());
+      if (!f) return { res: all, f };
+      const starts = all.filter((id) => fold(nameOf(id)).split(/\s+/).some((w) => w.startsWith(f)));
+      const inside = all.filter((id) => !starts.includes(id) && fold(nameOf(id)).includes(f));
+      return { res: [...starts, ...inside], f };
+    }
+    function label(id, f) {
+      const n = nameOf(id);
+      const i = f ? fold(n).indexOf(f) : -1;
+      const txt = i < 0 ? esc(n) : `${esc(n.slice(0, i))}<mark>${esc(n.slice(i, i + f.length))}</mark>${esc(n.slice(i + f.length))}`;
+      return `<span>${txt}</span><small>${SIDE[STOPS[id].side] || ''}</small>`;
+    }
+    function paint() {
+      list.querySelectorAll('li[data-id]').forEach((li, i) => li.setAttribute('aria-selected', String(i === active)));
+      const cur = items[active];
+      if (cur) {
+        input.setAttribute('aria-activedescendant', `${input.id}-o-${cur}`);
+        document.getElementById(`${input.id}-o-${cur}`)?.scrollIntoView({ block: 'nearest' });
+      } else input.removeAttribute('aria-activedescendant');
+    }
+    function show(q) {
+      const { res, f } = matches(q);
+      items = res;
+      active = f ? (res.length ? 0 : -1) : res.indexOf(input.dataset.value);
+      list.innerHTML = res.length
+        ? res.map((id) => `<li role="option" id="${input.id}-o-${id}" data-id="${id}"${id === input.dataset.value ? ' class="current"' : ''}>${label(id, f)}</li>`).join('')
+        : '<li class="none" role="option" aria-disabled="true">Bu adda iskele yok</li>';
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      paint();
+    }
+    function close() {
+      list.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+    }
+    function restore() { input.value = input.dataset.value ? nameOf(input.dataset.value) : ''; }
+    function pick(id) {
+      close();
+      if (!id) { restore(); return; }
+      input.value = nameOf(id);
+      if (id !== input.dataset.value) onPick(id);
+      input.blur();
+    }
+
+    input.addEventListener('focus', () => { input.select(); show(''); });
+    input.addEventListener('input', () => show(input.value));
+    input.addEventListener('keydown', (ev) => {
+      if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+        ev.preventDefault();
+        if (list.hidden) { show(''); return; }
+        if (!items.length) return;
+        active = ev.key === 'ArrowDown' ? (active + 1) % items.length : (active - 1 + items.length) % items.length;
+        paint();
+      } else if (ev.key === 'Enter') {
+        ev.preventDefault();
+        pick(items[active] ?? items[0]);
+      } else if (ev.key === 'Escape') {
+        if (!list.hidden) { ev.preventDefault(); close(); restore(); input.select(); }
+      } else if (ev.key === 'Tab' && !list.hidden && input.value !== nameOf(input.dataset.value || '') && items.length) {
+        pick(items[active] ?? items[0]);
+      }
+    });
+    list.addEventListener('pointerdown', (ev) => ev.preventDefault());  // odak kutuda kalsın
+    list.addEventListener('click', (ev) => {
+      const li = ev.target.closest('li[data-id]');
+      if (li) pick(li.dataset.id);
+    });
+    input.addEventListener('blur', () => {
+      if (list.hidden) return;
+      const typed = input.value.trim();
+      if (typed && typed !== nameOf(input.dataset.value || '') && items.length === 1) pick(items[0]);
+      else { close(); restore(); }
+    });
+    return {
+      set(id) { input.dataset.value = id; if (document.activeElement !== input) input.value = nameOf(id); },
+    };
+  }
+
+  let fromBox, toBox;
   function fillSelects() {
-    const origins = Object.keys(ENTRIES_BY_ORIGIN).sort(byName);
-    el.from.innerHTML = origins.map((id) => `<option value="${id}">${STOPS[id].name}</option>`).join('');
-    el.from.value = state.from;
-    const dests = reachable(state.from).sort(byName);
-    el.to.innerHTML = dests.map((id) => `<option value="${id}">${STOPS[id].name}</option>`).join('');
-    el.to.value = state.to;
+    if (!fromBox) {
+      fromBox = combo(el.from, () => Object.keys(ENTRIES_BY_ORIGIN).sort(byName), (id) => setRoute(id, state.to));
+      toBox = combo(el.to, () => reachable(state.from).sort(byName), (id) => setRoute(state.from, id));
+    }
+    fromBox.set(state.from);
+    toBox.set(state.to);
   }
 
   function setRoute(a, b) {
@@ -331,8 +424,6 @@
   }
 
   // ------------------------------------------------------------ olaylar
-  el.from.addEventListener('change', () => setRoute(el.from.value, state.to));
-  el.to.addEventListener('change', () => setRoute(state.from, el.to.value));
   el.swap.addEventListener('click', () => setRoute(state.to, state.from));
   el.locate.addEventListener('click', () => locate(false));
   el.more.addEventListener('click', () => {

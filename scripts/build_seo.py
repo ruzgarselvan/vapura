@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = os.path.join(ROOT, 'public')
 SITE = 'https://vapura.ruzgarselvan.workers.dev/'
 REPO = 'https://github.com/ruzgarselvan/vapura'
-V = '9'  # css/js sürümü (önbellek)
+V = '11'  # css/js sürümü (önbellek)
 
 ROUTES = [
     ('karakoy', 'kadikoy'), ('kadikoy', 'karakoy'), ('eminonu', 'kadikoy'), ('kadikoy', 'eminonu'),
@@ -151,6 +151,7 @@ FOOT_NAV = '''<nav class="foot-nav" aria-label="Site">
     <a href="/hatlar/">Vapur hatları</a>
     <a href="/sss/">Sık sorulan sorular</a>
     <a href="https://github.com/ruzgarselvan/vapura" rel="noopener">GitHub</a>
+    <a href="mailto:rvzgar@proton.me">İletişim</a>
   </nav>'''
 
 

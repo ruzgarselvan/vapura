@@ -69,7 +69,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <!-- deal: software · palette blue-black-cornflower (gece denizi zemini, gökyüzü mavisi vurgu) · type host (Host Grotesk + JetBrains Mono) · radius round · motion: açılışta sayaç bir kez yükselir, hover/press katmanı, kalkışa kalan süre çubuğu -->
@@ -88,17 +88,21 @@
     <h1 class="sr-only" id="page-h">İstanbul'da bir sonraki vapura kaç dakika kaldı?</h1>
 
     <div class="route" role="group" aria-label="Güzergâh">
-      <label class="field">
-        <span class="field-label">Neredesin</span>
-        <select id="from"></select>
-      </label>
+      <div class="field combo">
+        <label class="field-label" for="from">Neredesin</label>
+        <input id="from" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="from-list"
+          autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="İskele yaz ya da seç">
+        <ul class="combo-list" id="from-list" role="listbox" aria-label="Neredesin" hidden></ul>
+      </div>
       <button class="btn btn--secondary swap" id="swap" type="button" aria-label="Yönü değiştir">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15M19 8l-4-4M19 8l-4 4M20 16H5M5 16l4-4M5 16l4 4"/></svg>
       </button>
-      <label class="field">
-        <span class="field-label">Nereye</span>
-        <select id="to"></select>
-      </label>
+      <div class="field combo">
+        <label class="field-label" for="to">Nereye</label>
+        <input id="to" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="to-list"
+          autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="İskele yaz ya da seç">
+        <ul class="combo-list" id="to-list" role="listbox" aria-label="Nereye" hidden></ul>
+      </div>
     </div>
 
     <div class="hero" id="hero" aria-live="polite" tabindex="-1">
@@ -129,12 +133,13 @@
     <a href="/hatlar/">Vapur hatları</a>
     <a href="/sss/">Sık sorulan sorular</a>
     <a href="https://github.com/ruzgarselvan/vapura" rel="noopener">GitHub</a>
+    <a href="mailto:rvzgar@proton.me">İletişim</a>
   </nav>
   <p id="source"></p>
   <p>Hava, arıza ve bayram düzenlemeleri tarifeyi değiştirebilir. Yola çıkmadan iptalleri işletmenin sitesinden kontrol et.</p>
 </footer>
 
-<script src="app.js?v=9"></script>
+<script src="app.js?v=11"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 </body>
 </html>
