@@ -39,7 +39,10 @@ Tarifeler 17.12.2026 tarihinde, 2026–2027 kış tarifesinden bir kez alındı.
 
 ```
 public/              yayınlanan site (Cloudflare Workers statik varlıkları)
-  index.html         tek sayfa; SEO bölümü ve JSON-LD build_seo.py ile üretilir
+  index.html         geri sayım (uygulamanın kendisi)
+  hatlar/            popüler hatlar tablosu        ┐
+  hat/<a>-<b>/       hat başına saatler ve SSS     ├ build_seo.py üretir
+  sss/               sık sorulan sorular           ┘
   app.js             geri sayım, yürüme süresi, liste (bağımlılık yok)
   style.css
   data/seferler.json iskeleler, seferler, sıklık bantları
@@ -47,7 +50,7 @@ public/              yayınlanan site (Cloudflare Workers statik varlıkları)
 scripts/
   parse_sehirhatlari.py  Şehir Hatları hat sayfalarını ham JSON'a çevirir
   build_data.py          ham veriyi public/data/seferler.json'a çevirir
-  build_seo.py           popüler hatlar tablosu, SSS, JSON-LD, llms.txt, robots, sitemap
+  build_seo.py           hat sayfaları, hatlar, SSS, JSON-LD, llms.txt, robots, sitemap
 data/raw/            işletmelerden alınan ham tarifeler
 ```
 
@@ -86,8 +89,9 @@ npx wrangler deploy
 ## SEO
 
 - Başlık, açıklama, canonical, Open Graph ve Twitter etiketleri, paylaşım görseli.
-- JSON-LD: `WebApplication` ve tarifeden üretilen `FAQPage`.
-- Sayfada JavaScript olmadan da okunan "Popüler vapur hatları" tablosu ve sık sorulanlar.
+- Ana sayfada `WebApplication` ve `WebSite` yapılandırılmış verisi.
+- Tek sayfa değil: [`/hatlar/`](https://vapura.ruzgarselvan.workers.dev/hatlar/), 28 hat sayfası (örneğin [`/hat/karakoy-kadikoy/`](https://vapura.ruzgarselvan.workers.dev/hat/karakoy-kadikoy/)) ve [`/sss/`](https://vapura.ruzgarselvan.workers.dev/sss/). Hepsi JavaScript olmadan okunan statik HTML; hafta içi, cumartesi ve pazar saatleri, sıklık ve soru-cevaplar içerir.
+- Her sayfada `BreadcrumbList`, hat ve SSS sayfalarında `FAQPage`, hatlar sayfasında `ItemList` yapılandırılmış verisi.
 - Yapay zekâ arama ve asistanları için [`llms.txt`](https://vapura.ruzgarselvan.workers.dev/llms.txt); `robots.txt` bu botlara açıkça izin verir.
 
 ## Lisans

@@ -4,25 +4,42 @@
 
 Tarifeler 2026-12-17 tarihinde resmi sitelerden alındı (2026–2027 kış tarifesi): [Şehir Hatları](https://sehirhatlari.istanbul/tr/seferler/ic-hatlar), [Dentur Avrasya](https://www.denturavrasya.com/tr-TR/hatlarimiz), [Turyol](https://www.turyol.com/Home/Tarifeler), [Mavi Marmara](https://mavimarmara.net/tarifeler). Resmi tatillerde Pazar tarifesi uygulanır. Anlık iptaller için işletmenin sitesine bakılmalıdır.
 
-İskeleler: Bebek, Beşiktaş, Bostancı, Burgazada, Büyükada, Eminönü, Heybeliada, Kabataş, Kadıköy, Karaköy, Kınalıada, Moda, Ortaköy, Sirkeci, Üsküdar.
+## Sayfalar
 
-## Popüler hatlar (hafta içi)
+- [Canlı geri sayım](https://vapura.ruzgarselvan.workers.dev/): adresin sonuna güzergâh eklenir, örneğin https://vapura.ruzgarselvan.workers.dev/#karakoy-kadikoy
+- [Vapur hatları](https://vapura.ruzgarselvan.workers.dev/hatlar/): popüler hatların ilk ve son vapuru, sıklığı
+- [Sık sorulan sorular](https://vapura.ruzgarselvan.workers.dev/sss/)
 
-- Karaköy → Kadıköy: ilk 06:35, son 01:00, gündüz ~10 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#karakoy-kadikoy
-- Kadıköy → Karaköy: ilk 06:10, son 01:00, gündüz ~10 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#kadikoy-karakoy
-- Eminönü → Kadıköy: ilk 07:15, son 21:05, gündüz ~15 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#eminonu-kadikoy
-- Kadıköy → Eminönü: ilk 06:45, son 21:50, gündüz ~10 dk'da bir, yolculuk ~25 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#kadikoy-eminonu
-- Beşiktaş → Kadıköy: ilk 07:15, son 23:45, gündüz ~15 dk'da bir, yolculuk ~20 dk (Dentur Avrasya, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#besiktas-kadikoy
-- Kadıköy → Beşiktaş: ilk 06:45, son 23:15, gündüz ~15 dk'da bir, yolculuk ~20 dk (Dentur Avrasya, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#kadikoy-besiktas
-- Üsküdar → Eminönü: ilk 06:25, son 22:00, gündüz ~15 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#uskudar-eminonu
-- Eminönü → Üsküdar: ilk 06:40, son 22:30, gündüz ~15 dk'da bir, yolculuk ~15 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#eminonu-uskudar
-- Üsküdar → Karaköy: ilk 06:55, son 20:30, gündüz ~10 dk'da bir, yolculuk ~15 dk (Turyol, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#uskudar-karakoy
-- Kabataş → Üsküdar: ilk 06:55, son 00:10, gündüz ~10 dk'da bir, yolculuk ~15 dk (Dentur Avrasya, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#kabatas-uskudar
-- Üsküdar → Beşiktaş: ilk 06:10, son 00:40, gündüz ~15 dk'da bir, yolculuk ~15 dk (Dentur Avrasya). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#uskudar-besiktas
-- Ortaköy → Üsküdar: ilk 08:05, son 18:45, gündüz ~88 dk'da bir, yolculuk ~10 dk (Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#ortakoy-uskudar
-- Kabataş → Büyükada: ilk 06:45, son 23:30, gündüz ~45 dk'da bir, yolculuk ~105 dk (Dentur Avrasya, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#kabatas-buyukada
-- Bostancı → Büyükada: ilk 07:05, son 00:00, gündüz ~30 dk'da bir, yolculuk ~30 dk (Mavi Marmara, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#bostanci-buyukada
-- Büyükada → Bostancı: ilk 05:55, son 00:35, gündüz ~22 dk'da bir, yolculuk ~28 dk (Mavi Marmara, Şehir Hatları). Canlı geri sayım: https://vapura.ruzgarselvan.workers.dev/#buyukada-bostanci
+## Hatlar (hafta içi)
+
+- [Karaköy → Kadıköy](https://vapura.ruzgarselvan.workers.dev/hat/karakoy-kadikoy/): ilk 06:35, son 01:00, gündüz ~10 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları)
+- [Kadıköy → Karaköy](https://vapura.ruzgarselvan.workers.dev/hat/kadikoy-karakoy/): ilk 06:10, son 01:00, gündüz ~10 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları)
+- [Eminönü → Kadıköy](https://vapura.ruzgarselvan.workers.dev/hat/eminonu-kadikoy/): ilk 07:15, son 21:05, gündüz ~15 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları)
+- [Kadıköy → Eminönü](https://vapura.ruzgarselvan.workers.dev/hat/kadikoy-eminonu/): ilk 06:45, son 21:50, gündüz ~10 dk'da bir, yolculuk ~25 dk (Turyol, Şehir Hatları)
+- [Beşiktaş → Kadıköy](https://vapura.ruzgarselvan.workers.dev/hat/besiktas-kadikoy/): ilk 07:15, son 23:45, gündüz ~15 dk'da bir, yolculuk ~20 dk (Dentur Avrasya, Şehir Hatları)
+- [Kadıköy → Beşiktaş](https://vapura.ruzgarselvan.workers.dev/hat/kadikoy-besiktas/): ilk 06:45, son 23:15, gündüz ~15 dk'da bir, yolculuk ~20 dk (Dentur Avrasya, Şehir Hatları)
+- [Kabataş → Kadıköy](https://vapura.ruzgarselvan.workers.dev/hat/kabatas-kadikoy/): ilk 06:45, son 23:30, gündüz ~25 dk'da bir, yolculuk ~20 dk (Şehir Hatları)
+- [Kadıköy → Kabataş](https://vapura.ruzgarselvan.workers.dev/hat/kadikoy-kabatas/): ilk 07:05, son 23:05, gündüz ~20 dk'da bir, yolculuk ~20 dk (Şehir Hatları)
+- [Üsküdar → Eminönü](https://vapura.ruzgarselvan.workers.dev/hat/uskudar-eminonu/): ilk 06:25, son 22:00, gündüz ~15 dk'da bir, yolculuk ~20 dk (Turyol, Şehir Hatları)
+- [Eminönü → Üsküdar](https://vapura.ruzgarselvan.workers.dev/hat/eminonu-uskudar/): ilk 06:40, son 22:30, gündüz ~15 dk'da bir, yolculuk ~15 dk (Turyol, Şehir Hatları)
+- [Üsküdar → Karaköy](https://vapura.ruzgarselvan.workers.dev/hat/uskudar-karakoy/): ilk 06:55, son 20:30, gündüz ~10 dk'da bir, yolculuk ~15 dk (Turyol, Şehir Hatları)
+- [Karaköy → Üsküdar](https://vapura.ruzgarselvan.workers.dev/hat/karakoy-uskudar/): ilk 07:15, son 21:05, gündüz ~10 dk'da bir, yolculuk ~15 dk (Turyol, Şehir Hatları)
+- [Kabataş → Üsküdar](https://vapura.ruzgarselvan.workers.dev/hat/kabatas-uskudar/): ilk 06:55, son 00:10, gündüz ~10 dk'da bir, yolculuk ~15 dk (Dentur Avrasya, Şehir Hatları)
+- [Üsküdar → Kabataş](https://vapura.ruzgarselvan.workers.dev/hat/uskudar-kabatas/): ilk 06:45, son 00:00, gündüz ~10 dk'da bir, yolculuk ~15 dk (Dentur Avrasya, Şehir Hatları)
+- [Üsküdar → Beşiktaş](https://vapura.ruzgarselvan.workers.dev/hat/uskudar-besiktas/): ilk 06:10, son 00:40, gündüz ~15 dk'da bir, yolculuk ~15 dk (Dentur Avrasya)
+- [Beşiktaş → Üsküdar](https://vapura.ruzgarselvan.workers.dev/hat/besiktas-uskudar/): ilk 06:20, son 00:50, gündüz ~15 dk'da bir, yolculuk ~15 dk (Dentur Avrasya)
+- [Ortaköy → Üsküdar](https://vapura.ruzgarselvan.workers.dev/hat/ortakoy-uskudar/): ilk 08:05, son 18:45, gündüz ~88 dk'da bir, yolculuk ~10 dk (Şehir Hatları)
+- [Üsküdar → Ortaköy](https://vapura.ruzgarselvan.workers.dev/hat/uskudar-ortakoy/): ilk 07:50, son 18:30, gündüz ~92 dk'da bir, yolculuk ~10 dk (Şehir Hatları)
+- [Eminönü → Ortaköy](https://vapura.ruzgarselvan.workers.dev/hat/eminonu-ortakoy/): ilk 09:35, son 20:30, gündüz ~30 dk'da bir, yolculuk ~25 dk (Şehir Hatları)
+- [Ortaköy → Eminönü](https://vapura.ruzgarselvan.workers.dev/hat/ortakoy-eminonu/): ilk 07:50, son 21:15, gündüz ~40 dk'da bir, yolculuk ~25 dk (Şehir Hatları)
+- [Eminönü → Bebek](https://vapura.ruzgarselvan.workers.dev/hat/eminonu-bebek/): ilk 10:15, son 20:20, gündüz ~35 dk'da bir, yolculuk ~45 dk (Şehir Hatları)
+- [Bebek → Eminönü](https://vapura.ruzgarselvan.workers.dev/hat/bebek-eminonu/): ilk 08:00, son 19:30, gündüz ~60 dk'da bir, yolculuk ~40 dk (Şehir Hatları)
+- [Kabataş → Büyükada](https://vapura.ruzgarselvan.workers.dev/hat/kabatas-buyukada/): ilk 06:45, son 23:30, gündüz ~45 dk'da bir, yolculuk ~105 dk (Dentur Avrasya, Şehir Hatları)
+- [Büyükada → Kabataş](https://vapura.ruzgarselvan.workers.dev/hat/buyukada-kabatas/): ilk 05:45, son 21:45, gündüz ~62 dk'da bir, yolculuk ~110 dk (Dentur Avrasya, Şehir Hatları)
+- [Bostancı → Büyükada](https://vapura.ruzgarselvan.workers.dev/hat/bostanci-buyukada/): ilk 07:05, son 00:00, gündüz ~30 dk'da bir, yolculuk ~30 dk (Mavi Marmara, Şehir Hatları)
+- [Büyükada → Bostancı](https://vapura.ruzgarselvan.workers.dev/hat/buyukada-bostanci/): ilk 05:55, son 00:35, gündüz ~22 dk'da bir, yolculuk ~28 dk (Mavi Marmara, Şehir Hatları)
+- [Bostancı → Heybeliada](https://vapura.ruzgarselvan.workers.dev/hat/bostanci-heybeliada/): ilk 07:05, son 00:00, gündüz ~30 dk'da bir, yolculuk ~35 dk (Mavi Marmara, Şehir Hatları)
+- [Heybeliada → Bostancı](https://vapura.ruzgarselvan.workers.dev/hat/heybeliada-bostanci/): ilk 05:40, son 00:50, gündüz ~28 dk'da bir, yolculuk ~35 dk (Mavi Marmara, Şehir Hatları)
 
 ## Veri
 
