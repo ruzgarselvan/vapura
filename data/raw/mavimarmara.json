@@ -1,0 +1,482 @@
+{
+ "bostanci": [
+  [
+   "07:10",
+   "HEYBELİADA - BÜYÜKADA",
+   true
+  ],
+  [
+   "08:05",
+   "HEYBELİADA - BÜYÜKADA",
+   false
+  ],
+  [
+   "08:05",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "09:00",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "09:05",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "10:30",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "10:30",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "11:35",
+   "HEYBELİADA - BÜYÜKADA",
+   false
+  ],
+  [
+   "12:00",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "12:30",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "13:30",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "14:30",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "14:45",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "15:30",
+   "HEYBELİADA - BÜYÜKADA",
+   false
+  ],
+  [
+   "16:20",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "16:30",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "17:30",
+   "HEYBELİADA - BÜYÜKADA",
+   false
+  ],
+  [
+   "17:35",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "18:20",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "18:30",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "19:30",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "19:40",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "21:05",
+   "HEYBELİADA - BÜYÜKADA",
+   false
+  ],
+  [
+   "21:05",
+   "KINALIADA - BURGAZADA",
+   false
+  ],
+  [
+   "22:00",
+   "BÜYÜKADA - HEYBELİADA",
+   false
+  ],
+  [
+   "23:00",
+   "HEYBELİADA - BÜYÜKADA",
+   false
+  ],
+  [
+   "23:00",
+   "KINALIADA - BURGAZADA",
+   false
+  ]
+ ],
+ "burgazada": [
+  [
+   "07:00",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "07:45",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "08:45",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "09:45",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "11:15",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "12:45",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "15:10",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "17:10",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "18:15",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "19:10",
+   "KINALIADA-BOSTANCI",
+   false
+  ],
+  [
+   "20:25",
+   "KINALIADA-BOSTANCI",
+   false
+  ]
+ ],
+ "buyukada": [
+  [
+   "06:20",
+   "HEYBELİADA-BOSTANCI",
+   false
+  ],
+  [
+   "07:25",
+   "DİREKT BOSTANCI",
+   true
+  ],
+  [
+   "08:00",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "08:50",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "09:35",
+   "HEYBELİADA-BOSTANCI",
+   false
+  ],
+  [
+   "11:05",
+   "HEYBELİADA-BOSTANCI",
+   false
+  ],
+  [
+   "12:20",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "13:05",
+   "HEYBELİADA-BOSTANCI",
+   false
+  ],
+  [
+   "14:05",
+   "HEYBELİADA-BOSTANCI",
+   false
+  ],
+  [
+   "15:20",
+   "HEYBELİADA-BOSTANCI",
+   false
+  ],
+  [
+   "16:15",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "17:25",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "18:15",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "19:20",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "20:35",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "21:50",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "22:35",
+   "HEYBELİADA",
+   false
+  ]
+ ],
+ "heybeliada": [
+  [
+   "06:35",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "07:10",
+   "BÜYÜKADA-BOSTANCI",
+   true
+  ],
+  [
+   "07:45",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "08:35",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "09:50",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "11:20",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "12:05",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "13:20",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "14:20",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "15:35",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "16:00",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "17:10",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "18:00",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "19:05",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "20:20",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "21:35",
+   "BÜYÜKADA-BOSTANCI",
+   false
+  ],
+  [
+   "23:30",
+   "BÜYÜKADA",
+   false
+  ]
+ ],
+ "kinaliada": [
+  [
+   "07:15",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "08:00",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "08:30",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "09:00",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "09:30",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "10:00",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "10:55",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "11:30",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "12:25",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "13:00",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "14:55",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "15:25",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "16:55",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "17:25",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "18:00",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "18:30",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "18:55",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "19:25",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "20:05",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "20:40",
+   "DİREKT BOSTANCI",
+   false
+  ],
+  [
+   "21:30",
+   "BURGAZADA",
+   false
+  ],
+  [
+   "23:25",
+   "BURGAZADA",
+   false
+  ]
+ ]
+}

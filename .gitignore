@@ -1,0 +1,7 @@
+.taste-skill/
+shots/
+.wrangler/
+.claude/
+.DS_Store
+node_modules/
+__pycache__/
